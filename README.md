@@ -116,3 +116,21 @@ You can support [Luke Usher](https://github.com/LukeUsher), initiator of Cxbx-Re
 * [XboxDev](https://github.com/xboxdev) - Providing Xbox hardware research & useful tooling.
 * [XbSymbolDatabase](https://github.com/Cxbx-Reloaded/XbSymbolDatabase) - Providing support to detect symbols across XDK builds from reverse engineered retail titles.
 * [Xbox Kernel Test Suite](https://github.com/Cxbx-Reloaded/xbox_kernel_test_suite) - Making accurate tests on hardware to compare against cxbxr's kernel implementation.
+
+## Ficha del proyecto
+
+Fork legado de Cxbx-Reloaded, emulador de la Xbox original con componentes C++ y CMake.
+
+### Contenido
+
+- [src](./src), [import](./import), [projects](./projects), [doc](./doc), [CMakeLists.txt](./CMakeLists.txt), [projects/cxbx/CMakeLists.txt](./projects/cxbx/CMakeLists.txt), [projects/imgui/CMakeLists.txt](./projects/imgui/CMakeLists.txt), [projects/libtom/CMakeLists.txt](./projects/libtom/CMakeLists.txt), [projects/libusb/CMakeLists.txt](./projects/libusb/CMakeLists.txt).
+
+### Uso
+
+Consulta las instrucciones originales de compilación e instalación para esta revisión. Los requisitos dependen de la plataforma de destino.
+
+### Origen
+
+- [Repositorio de origen](https://github.com/senior23enginer/Cxbx-Reloaded)
+- [Proyecto del que deriva](https://github.com/Cxbx-Reloaded/Cxbx-Reloaded-legacy)
+- Licencia de origen en [COPYING](./COPYING).
